@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth &amp; Ledger keeps one household's budget in one place: income and spending, monthly budgets, savings goals and plain-English reports. Works offline, on desktop and phone.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span><span class="brand-name">Hearth &amp; Ledger</span><br>
+      <span class="brand-sub">THE RIVERA HOUSEHOLD · NOVEMBER 2026</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="page" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>Hearth &amp; Ledger — a household budget kept by hand, in the browser. Your changes are saved on this device only; nothing leaves it.</p>
+  <p><button class="link-btn" data-action="reset-demo">Reset demo data</button> · All figures are the Rivera household’s example books for November 2026.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
